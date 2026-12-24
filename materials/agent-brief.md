@@ -73,7 +73,7 @@ dissolve a list into a paragraph, or drop a component to fit.
   (the four items under "Contested or moving" in the map).
 - Citations in the exact form of the map's appendix; anything the map marks reported is "reported"
   on the page too. The AFML book is described, never quoted.
-- NEVER "draw" or "draws"; say the mechanism ("a random draw", "decided by seed").
+- Describe chance in plain words; say the mechanism ("a random draw", "decided by seed").
 - Default to the English word. No Chinese terms are expected on these pages.
 - **No coins, tokens, tickers, prices, market data, exchange or vendor names, chain names, named
   funds, named incidents or named people other than the cited authors. No investment, trading or
